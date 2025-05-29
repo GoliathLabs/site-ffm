@@ -1,7 +1,7 @@
-From 00796ace7e2b0e1dda441317c5196e95c2f21e0c Mon Sep 17 00:00:00 2001
+From 37d9e59c2de5f99d4e93d186cbad45979cf4b6af Mon Sep 17 00:00:00 2001
 From: Grische <github@grische.xyz>
 Date: Thu, 29 May 2025 11:06:28 +0200
-Subject: [PATCH 4/4] patches: fix AP3935 port assignment
+Subject: [PATCH 2/3] patches: fix AP3935 wan/lan LED assignment
 
 ---
  ...6x-fix-Extreme-Networks-AP3935-ports.patch | 22 +++++++++++++++++++
