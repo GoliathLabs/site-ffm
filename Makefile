@@ -1,6 +1,6 @@
 GLUON_BUILD_DIR := gluon-build
-GLUON_GIT_URL := https://github.com/freifunk-gluon/gluon.git
-GLUON_GIT_REF := 480fdf574e1818b30809ef4d03ff9213fdcdb508 # gluon main (2025-05-22)
+GLUON_GIT_URL := https://github.com/GoliathLabs/gluon.git
+GLUON_GIT_REF := 4a697437d7aeda2ca99364f7dabb40cc15c61815 # gluon main (2025-05-22)
 
 PATCH_DIR := ./patches
 SECRET_KEY_FILE ?= ${HOME}/.gluon-secret-key
