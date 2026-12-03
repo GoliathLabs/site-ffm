@@ -56,3 +56,4 @@ if ! git apply --ignore-space-change --ignore-whitespace --whitespace=nowarn --v
 fi
 
 echo "Patching finished."
+# test
