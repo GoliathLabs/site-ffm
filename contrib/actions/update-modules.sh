@@ -61,3 +61,5 @@ for MODULE in ${GLUON_SITE_FEEDS}; do
 	# remove the checkout
 	rm -fr "${CHECKOUT}"
 done
+
+if [ then
