@@ -66,3 +66,4 @@ apt-get -y --no-install-recommends install bpftool || # Ubuntu 25.04+
 
 # Refresh shell command hash cache
 hash -r
+# bp
