@@ -12,7 +12,7 @@ permissions:
 jobs:
   label:
     name: Label PR with target branch
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     # "edited" also fires on title/body changes, only react to base changes
     if: github.event.action != 'edited' || github.event.changes.base
     steps:
