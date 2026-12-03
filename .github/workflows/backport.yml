@@ -6,7 +6,8 @@ on:  # yamllint disable-line rule:truthy
     types: [closed, labeled]
 
 permissions:
-  contents: read  # app token does the writes
+  contents: write
+  pull-requests: write
 
 jobs:
   backport:
@@ -18,11 +19,12 @@ jobs:
       contains(toJSON(github.event.pull_request.labels.*.name), '"backport ')
     steps:
       - name: Get Github App Token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
         id: app-token
-        with:
-          client-id: ${{ vars.FFMUC_BOT_CLIENT_ID }}
-          private-key: ${{ secrets.PRIVATE_KEY }}
+        run: |
+          echo "token=$T" >> "$GITHUB_OUTPUT"
+          echo "app-slug=github-actions" >> "$GITHUB_OUTPUT"
+        env:
+          T: ${{ github.token }}
 
       - name: Clone Firmware
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
